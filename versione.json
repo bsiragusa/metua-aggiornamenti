@@ -1,0 +1,11 @@
+{
+ "versione": 10,
+ "basi": {
+  "9": {
+   "file": "metua_10_da_9.bin",
+   "sha256": "329d1acc5f864a6b15f15be4b5b2afd605f77c4ff4047bd4e5600841f373e1a9",
+   "peso": 12664,
+   "firma": "iUP6xoZrhziWIx5FU6iuzyIuZ24RqR65/cSew7ERVtnGLOKC6B5qm5h9DJNFcTjVOel3a0kS3xuoXxuajYP7WcFhpAQFXeNZERjhnhCo+wNe7ZsOCOlXAZJhi92nvR3McpKulHiICwkAfgC3FlZlnfeTY/AsNonK109SV9kxQCaQYl1sSnyXzFFfSYWxFelDCscfCCJSkylxNcq4P2NW8/aIx5Pl1mOT3AvW2gDWVQHpiEwgG2XoGDR2FiZw440md8DlT/76AFbJQUXOezHKvtJahk4VgM245+MSPmanH5yLNSKdVv/BohIrWVf4l75u7mRUfnZcg0GDxuSC0s0uRA=="
+  }
+ }
+}
