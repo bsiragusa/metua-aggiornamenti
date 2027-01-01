@@ -1,11 +1,11 @@
 {
- "versione": 18,
+ "versione": 19,
  "basi": {
   "9": {
-   "file": "metua_18_da_9.bin",
-   "sha256": "f7927a97c80c797d8344be23f59a76818bde274112fb4a13e3aadfce3924b3de",
-   "peso": 36300264,
-   "firma": "ItXxgGifz2j2aTti/Zat+XfJPdZ1TXJ2XRmeSn9oYrJx1Tb5XpJpd5D0AFZ9W0zf36i2H2l8of798iKRuUbVb+Rv4uoAULghUBwM44nDT4FhVwCH+uK33TSTL4lWZj+8yJHY2OC4OMgsxtkfj6kYJXDIBDCFlhAkcjxkABY2PDpVesrwKNfjPRnHR2RqHkPBhTzDcnEo0CWoK/E4GHTn0qyEXdgmrqjq5erIn86QPXZrAhm0eHIjC/GuZAWakcMXudxRUjMO6/J3JJJngAYVshO2pJ0+CKDDRI+qEbunNB/FlO/zws2Ym5A0pjp2ESYanL6qr4YqBv56Jb8M+y15qw=="
+   "file": "metua_19_da_9.bin",
+   "sha256": "25d4b6ff2eaaecb705138ea1586f3c9dc7880efd4072f80817830f58eccb6fd1",
+   "peso": 62171656,
+   "firma": "SjB302HD4+NJzzvpbN/bbF5FiBu6OyKcKVV5xKGgrLBtxsbSlZYBqLYaNvwMLqy47Q4Y/bxoVvG/SjBR/o3uYhNwJGmRppUIb3SOxCGelnr5qmT6N5u8MX3B1l9keoVbzieUz6ZtO+8XqqiDrrICIUnnwKR0SNDTauBHsLNlIPDP6yiHkSKzLfvdn4/aUJzaoMisPLcosxBd4JTaqT2JmlX2ZE/K0KoSrLug2vJt1uGKmtWe54E+/4wgi41qZe1SyNmXgvBFPYcLnCwewttgQEemt3Fp3JzbA8gL+EY3nlWTpDjhJK822g5F4U3RKBOvdwwK4BgH16Xr0nbDLhrlrQ=="
   }
  }
 }
