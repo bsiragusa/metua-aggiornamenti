@@ -1,17 +1,17 @@
 {
- "versione": 24,
+ "versione": 25,
  "basi": {
   "23": {
-   "file": "metua_24_da_23.bin",
-   "sha256": "275f0fd065105ea9954489392536f9e70b218085d7d01a4f03ff09b4abe7f288",
-   "peso": 261144,
-   "firma": "S9SMReApkRMCkHFiO6vXzMaRS8Y2nW5i8GKLtgxf69pigopHidaJuoCON32Egt925Rx5ccDDXnigyGEZQrKnVFl2ih7GAfCmnNd9dyH8N7qzjCMHK015q2tPZVw0NgixvQrXetX+Cm1hAa7ikZLLX8suT+H8iB1kd73mdIqIhAo/mJdyLTEShNGhrPwhErPs0WJiq+uXfAnUl8Im5ZNOyyABKRBPuVJEfLUVwryHK1JfB/5ewmaRG/u1iFFv85r8hh0zw4a5uwCxDQkiyi1fL3vs1xvGE+qzCiFbbHgjR7gholhJaAgBMtGLNNEy3B6A9A/iZJ5rrh9VaYvtdIVGuw=="
+   "file": "metua_25_da_23.bin",
+   "sha256": "0b7d85091cf0dd0f712ad298d45ec2aa0c6ae807bfe30454fb3608be5ba45559",
+   "peso": 15441224,
+   "firma": "US5FSB0WW9+xdPKRI1yVnlDaMJEdyEskFv3FunTWBMKWaDnAkgAnTZFHz5MODUpOcyI/VkIqVbmAiL7h/jkBxrvdkL4W5nZRRmp+GVp/m+/2x09WD8z2YBN3ZJflWWJBa9ofNi6pgeXaavlrTHHBNpKVPaqbK70OKJrO2gYkyxHCZwOxVaQ0Y9SdEG8DgoZKu9PsWqbG4Q7UAbxFGckg+f3/ih1sDQzdkQVS4joYagwE3m/VxK3N5ppgmTEwv2rSDZOljtESrQ+iv1SQabeIHLEOG9qyXxIUVeQlQ5Ne0Zm7Ec9h+UzMWZzH34XvelQPhsexwqtvijEcM4H5T46IWw=="
   },
   "9": {
-   "file": "metua_24_da_9.bin",
-   "sha256": "5137c6673ada401b86ef7268f06531e81cbb2ef55ebef43d8afa4478c42fa25c",
-   "peso": 83327576,
-   "firma": "Pu/aPJORSrm+YqNS7j/LfvLNr+k/xCKCsXVtAKKvGutgygyktOPbhp1J1+cqujZyfWoQuG7fcpikiC456qbAfX2FT2ddn0e4xkEZUn44azOo2JscSyn7n8ER9YU8wexWT/CpARI/+yJjjY85ROUaEEUYBd4gl4hpmSaCxT6GRknhbndMIp0N6/CKRlGmz7IkkPSCq9kFBwdt+5l5b+yiM24z+WkDGtsv8TctTdA6GVsX3OzJK2CWqpuMdHi4fvfYwLVrFQuFUbIN8+3rryEwGVQiFG3FSxvLZ0dVfDEEFX3VazOwXI6sj6sk5ZeWIxA78iJQzNz2NFR5pGEnnQTkIQ=="
+   "file": "metua_25_da_9.bin",
+   "sha256": "50e3891e42ae9a7650ba91aaa2dc117ac5e6b200031f230e4d7b7afcf37deb06",
+   "peso": 85422072,
+   "firma": "a8xkBmc2r8NSozzCz+nT0vx+VhOv2hUStW/KcW6tHVPNyPGZt1jeNIoADKwWR0QVsQ9+XIcQWlSViCEK/NtFNqpXX83tBI57qmzK2mawXAUkUcwYu6bRpr15z3dmk1RnZRR6UR03leTw53bistaGRbdZFZGK8/f/SBzg4Nt+dFq5ITNr7VyXt/qXAgzxU9Doz/2WLEIgxRzyFKIF7AfiWdPf4NpzB/2FXHmHKyp3mdKzi+pWUHTZ24RW4Zh4w/j3FTgJkiIwPaRDHIgn8yocGd4u+6+0S6y9pXxfAOhDwrPL6Ro3YEf4KJJHGg5V5ZCw9aQh4+rV9kc7IxQ//4tpPQ=="
   }
  }
 }
